@@ -2,21 +2,6 @@
 
 ## 1.  Create the `.env` File
 
-In the `backend` directory, create a file named `.env` and paste the following content:
-
-```env
-DATABASE_URL=postgresql://postgres:admin@localhost:5432/postgres
-FLASK_APP=index.py
-PIPENV_VERBOSITY=-1
-SECRET_KEY='NZITSkillsMonitorApplication'
-export GUNICORN_CMD_ARGS="--timeout 600"
-
-ADMIN_USERNAME="admin"
-ADMIN_PASSWORD="verylongadminpassword"
-
-OPENAI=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
-```
-
 ## 2. Import the Database
 
 ## 3. Set Up Python Virtual Environment
