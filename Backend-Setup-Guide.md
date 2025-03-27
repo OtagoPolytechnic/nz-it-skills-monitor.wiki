@@ -17,7 +17,7 @@ Step 3: Activate the virtual environment
 ```
 Step 4: Install dependencies
 ```
-pip install -r `requirements.txt`
+pip install -r requirements.txt
 ```
 Step 5: Save the current environment to `requirements.txt`
 ```
