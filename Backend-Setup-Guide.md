@@ -39,7 +39,7 @@ flask db upgrade
 ```
 Step 4: Navigate to the Scrapy spider directory
 ```
-cd backend/itjobscraper/itjobscraper
+cd itjobscraper/itjobscraper
 ```
 Step 5: Run the spider
 ```
