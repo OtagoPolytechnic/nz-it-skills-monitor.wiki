@@ -9,3 +9,11 @@ made a scrapy, it scrapes the data and also the html of the seek page
 
 
 ***
+
+# Week 9 Meeting 1 31/03/2025 - All members
+
+**Anson** -
+
+**Jack** - Will be working on scraper until thursday where we will decide between Ahmad and mines
+
+*Ahmad** - 
