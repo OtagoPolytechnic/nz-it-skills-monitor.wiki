@@ -14,6 +14,6 @@ made a scrapy, it scrapes the data and also the html of the seek page
 
 **Anson** -
 
-**Jack** - Will be working on scraper until thursday where we will decide between Ahmad and mines
+**Jack** - Will be working on scraper until Thursday where we will decide between Ahmad and mines
 
-*Ahmad** - 
+*Ahmad** - Use AI to generate reusable XPath variables for extracting job details, and clean the HTML by removing unnecessary elements such as the header, footer, navigation menu, sidebar, and other non-essential content.
