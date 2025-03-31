@@ -1,4 +1,4 @@
-# Week8  Meeting 1   27/03/2024 - All members  
+# Week6  Meeting 1   27/03/2025 - All members  
 
 **Anson**  - Working on scraping the salary and skills data, while the rest of the scraping is functioning fine. Also working on the frontend for the fourth tab, which displays IT jobs in New Zealand.
 
@@ -10,7 +10,7 @@ made a scrapy, it scrapes the data and also the html of the seek page
 
 ***
 
-# Week 9 Meeting 1 31/03/2025 - All members
+# Week 7 Meeting 1 31/03/2025 - All members
 
 **Anson** -
 
