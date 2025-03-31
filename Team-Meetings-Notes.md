@@ -4,7 +4,8 @@
 
 **Jack** - Attempting to combat being blocked by Seek and their Cloudflare anti-scraping measures
 
-**Admad** 
+**Ahmad** 
+made a scrapy, it scrapes the data and also the html of the seek page
 
 
 ***
