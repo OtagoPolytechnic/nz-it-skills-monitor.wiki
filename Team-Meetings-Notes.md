@@ -1,4 +1,4 @@
-# Week6  Meeting 1   27/03/2025 - All members  
+# Week 6 Meeting 1 27/03/2025 - All members  
 
 **Anson**  - Working on scraping the salary and skills data, while the rest of the scraping is functioning fine. Also working on the frontend for the fourth tab, which displays IT jobs in New Zealand.
 
@@ -14,6 +14,6 @@ made a scrapy, it scrapes the data and also the html of the seek page
 
 **Anson** -
 
-**Jack** - Will be working on scraper until Thursday where we will decide between Ahmad and mines
+**Jack** - Will be working on my scraper until Thursday, where we will decide between Ahmad and I's scraper to move on with
 
 *Ahmad** - Use AI to generate reusable XPath variables for extracting job details, and clean the HTML by removing unnecessary elements such as the header, footer, navigation menu, sidebar, and other non-essential content.
