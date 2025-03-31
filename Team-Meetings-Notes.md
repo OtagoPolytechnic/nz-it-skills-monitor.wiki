@@ -12,7 +12,7 @@ made a scrapy, it scrapes the data and also the html of the seek page
 
 # Week 7 Meeting 1 31/03/2025 - All members
 
-**Anson** -
+**Anson** - Will be rewrite the entire front end to make it cleaner and easier to manage and track 
 
 **Jack** - Will be working on my scraper until Thursday, where we will decide between Ahmad and I's scraper to move on with
 
