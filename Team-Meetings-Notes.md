@@ -17,3 +17,12 @@ made a scrapy, it scrapes the data and also the html of the seek page
 **Jack** - Will be working on my scraper until Thursday, where we will decide between Ahmad and I's scraper to move on with
 
 *Ahmad** - Use AI to generate reusable XPath variables for extracting job details, and clean the HTML by removing unnecessary elements such as the header, footer, navigation menu, sidebar, and other non-essential content.
+
+***
+# Week 7 Meeting 2 03/04/2025 - All members
+
+**Anson** - 
+
+**Jack** - Clean up scraper code, scrape tokens as well as jobid in case it needs the token to access the job page, next step is to send a job page off to chatgpt to generate xpaths and then start getting actual data from all pages
+
+*Ahmad** - 
