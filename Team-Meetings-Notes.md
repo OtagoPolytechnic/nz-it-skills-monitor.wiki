@@ -25,4 +25,4 @@ made a scrapy, it scrapes the data and also the html of the seek page
 
 **Jack** - Clean up scraper code, scrape tokens as well as jobid in case it needs the token to access the job page, next step is to send a job page off to chatgpt to generate xpaths and then start getting actual data from all pages
 
-**Ahmad** - 
+**Ahmad** - made the spider works, however seems like Jack's spider is working better, next goal is to send the page to chatgpt and get the xpaths dynamically. 
