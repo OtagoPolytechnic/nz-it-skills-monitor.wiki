@@ -5,7 +5,9 @@
 **Jack** - Attempting to combat being blocked by Seek and their Cloudflare anti-scraping measures
 
 **Ahmad** 
-made a scrapy, it scrapes the data and also the html of the seek page
+made a scrapy, it scrapes the data and also the html of the seek page.
+
+
 ***to do:*** make the ai to make expaths dynamically
 
 
