@@ -6,6 +6,7 @@
 
 **Ahmad** 
 made a scrapy, it scrapes the data and also the html of the seek page
+to do: make the ai to make expaths dynamically
 
 
 ***
