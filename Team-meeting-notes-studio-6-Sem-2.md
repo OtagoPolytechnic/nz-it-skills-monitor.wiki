@@ -5,3 +5,5 @@
 
 # Week 1 Member Meeting `Date: 21/07/2025`
 
+- Anson : 
+- Ahmad :
