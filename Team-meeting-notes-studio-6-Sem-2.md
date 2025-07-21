@@ -1,10 +1,14 @@
 <details>
-<summary>Week 1 David Meeting Date: 21/07/2025</summary>
+<summary>Week 1 Date: 21/07/2025</summary>
 
-- safjlsadjf;lsajfosa jsjdafl sjadkof
+# David Meeting Notes
 
-- [Week 1 Member Meeting Date: 21/07/2025](#)
-- draojg iodajf;oadj;osda jg;odahj
+- choose who will be front end and back end person
+- improve the front end
+
+## Week 1 Member Meeting Date: 21/07/2025
+- improve heatmap
+- api key from David and study the back end
 </details>
 
 <details>
