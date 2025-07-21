@@ -7,3 +7,10 @@
 
 - Anson : 
 - Ahmad :
+
+# Week 2 David Meeting `Date: `
+
+- asd
+- das
+
+### Week 2 
