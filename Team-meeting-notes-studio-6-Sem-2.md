@@ -1,3 +1,7 @@
-# Week 1 Meeting 1 date: 21/07/2025
+# Week 1 Meeting `Date: 21/07/2025`
 
+- Need to improve the website interface
+- Decide who will handle the spider run process on the backend and manage the spider’s API key account.
+
+# Week 1 Member Meeting `Date: 21/07/2025`
 
