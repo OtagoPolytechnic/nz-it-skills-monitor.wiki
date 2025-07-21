@@ -1,16 +1,15 @@
-# Week 1 David Meeting `Date: 21/07/2025`
+### Team meeting notes studio 6 Sem 2
 
-- Need to improve the website interface
-- Decide who will handle the spider run process on the backend and manage the spider’s API key account.
+<details>
+<summary>Week 1 David Meeting Date: 21/07/2025</summary>
 
-### Week 1 Member Meeting `Date: 21/07/2025`
+- [Week 1 Member Meeting Date: 21/07/2025](#)
 
-- Anson : 
-- Ahmad :
+</details>
 
-# Week 2 David Meeting `Date: `
+<details>
+<summary>Week 2 David Meeting Date:</summary>
 
-- asd
-- das
+- Week 2 notes here
 
-### Week 2 
+</details>
