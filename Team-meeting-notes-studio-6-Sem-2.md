@@ -1,10 +1,10 @@
 <details>
 <summary>Week 1 David Meeting Date: 21/07/2025</summary>
 
-safjlsadjf;lsajfosa jsjdafl sjadkof
+- safjlsadjf;lsajfosa jsjdafl sjadkof
 
 - [Week 1 Member Meeting Date: 21/07/2025](#)
-draojg iodajf;oadj;osda jg;odahj
+- draojg iodajf;oadj;osda jg;odahj
 </details>
 
 <details>
