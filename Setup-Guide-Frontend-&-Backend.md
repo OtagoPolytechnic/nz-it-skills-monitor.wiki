@@ -1,4 +1,4 @@
-## This guide walks you through setting up the frontend & backend environment for local development.
+# This guide walks you through setting up the frontend & backend environment for local development.
 
 # Front End
 
@@ -32,9 +32,7 @@ FLASK_APP=index.py
 PIPENV_VERBOSITY=-1
 SECRET_KEY='NZITSkillsMonitorApplication'
 export GUNICORN_CMD_ARGS="--timeout 600"
-```
- 
-```
+
 ADMIN_USERNAME="admin"
 ADMIN_PASSWORD="verylongadminpassword"
 ```
