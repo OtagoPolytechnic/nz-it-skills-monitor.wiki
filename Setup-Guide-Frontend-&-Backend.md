@@ -1,4 +1,26 @@
-## This guide walks you through setting up the backend environment for local development.
+## This guide walks you through setting up the frontend & backend environment for local development.
+
+# Front End
+
+## Create the `.env` file in frontend root directly
+
+copy paste this into the .env file
+
+```
+VITE_API_URL = http://127.0.0.1:5000
+```
+
+## Open the terminal
+
+```
+npm i
+```
+
+```
+npm run dev
+```
+
+# Back End
 
 ## 1.  Create the `.env` File
 
