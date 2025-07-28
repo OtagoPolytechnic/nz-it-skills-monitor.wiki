@@ -12,7 +12,7 @@
 </details>
 
 <details>
-<summary>Week 2 David Meeting Date:</summary>
+<summary>Week 2 Meeting Date:28/07/2025</summary>
 
 - Week 2 notes here
 # David meeting notes
