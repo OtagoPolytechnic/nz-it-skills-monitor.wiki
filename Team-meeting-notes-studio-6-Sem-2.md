@@ -14,22 +14,22 @@
 <details>
 <summary>Week 2 Meeting Date: 28/07/2025</summary>
 
-# 📝 David Meeting Notes – Ahmad
+# 📝 Feedback from David
 
-## ✅ Action Items / Feedback from David
+## Ahmad
 
-- ❌ **Remove Heatmap Toggle Button**  
+- **Remove Heatmap Toggle Button**  
   The standalone heatmap toggle button should be removed for simplicity.
 
-- 🔄 **Split Visual Section into Two Equal Parts**
+- **Split Visual Section into Two Equal Parts**
   - **Left:** Display the Heatmap  
   - **Right:** Display Graph/Chart  
   This layout improves visual clarity and content distribution.
 
-- 🧭 **Centralize Page Layout**  
+- **Centralize Page Layout**  
   Ensure the entire page content is centered to enhance visual balance and user focus.
 
-- 🎨 **Unify Color Scheme**  
+- **Unify Color Scheme**  
   Use a simplified, consistent theme across all graphs and charts for a more professional look.
 
 ---
