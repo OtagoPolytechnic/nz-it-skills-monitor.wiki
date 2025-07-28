@@ -14,19 +14,44 @@
 <details>
 <summary>Week 2 Meeting Date: 28/07/2025</summary>
 
-# David Meeting Notes
+# 📝 David Meeting Notes – Ahmad
 
-### Ahmad: 
+## ✅ Action Items / Feedback from David
 
-- Action Items / Feedback from David
+- ❌ **Remove Heatmap Toggle Button**  
+  The standalone heatmap toggle button should be removed for simplicity.
 
-- Remove the standalone heatmap toggle button.
-- Split the first visual section into two equal parts:
-  - Left: Heatmap  
-  - Right: Graph/chart
-- Centralize the page layout for improved visual balance.
-- Simplify the color scheme and apply a consistent theme across all graphs.
+- 🔄 **Split Visual Section into Two Equal Parts**
+  - **Left:** Display the Heatmap  
+  - **Right:** Display Graph/Chart  
+  This layout improves visual clarity and content distribution.
 
-### Anson
+- 🧭 **Centralize Page Layout**  
+  Ensure the entire page content is centered to enhance visual balance and user focus.
+
+- 🎨 **Unify Color Scheme**  
+  Use a simplified, consistent theme across all graphs and charts for a more professional look.
+
+---
+
+## 📚 Action Item – Anson
+
+- 📖 **Study Backend Scraping Process**  
+  Anson should understand how the backend scraping works and what data it retrieves.
+
+- ⚙️ **Fix Admin "Start Scraping" Button**  
+  Ensure the "Start Scraping" button on the Admin page triggers the backend scraping functionality correctly when clicked.
+
+---
+
+## 📌 Next Steps
+
+- [ ] Refactor layout according to David's feedback  
+- [ ] Remove unnecessary toggle UI components  
+- [ ] Update theme and colors across all charts  
+- [ ] Verify Admin button triggers backend  
+- [ ] Anson to document understanding of the scraping process
+
+
 </details>
 
