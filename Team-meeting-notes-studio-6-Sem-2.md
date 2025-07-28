@@ -16,7 +16,7 @@
 
 # David Meeting Notes
 
-- Ahmad
+### Ahmad: 
 
 - Action Items / Feedback from David
 
@@ -27,5 +27,6 @@
 - Centralize the page layout for improved visual balance.
 - Simplify the color scheme and apply a consistent theme across all graphs.
 
+### Anson
 </details>
 
