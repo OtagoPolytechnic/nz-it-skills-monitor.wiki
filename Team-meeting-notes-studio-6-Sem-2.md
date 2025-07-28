@@ -17,31 +17,31 @@
 
 # 📝 David Meeting Notes
 
-## ✅ Action Items – Ahmad
+## Ahmad
 
-- ❌ **Remove Heatmap Toggle Button**  
+- **Remove Heatmap Toggle Button**  
   The standalone heatmap toggle button should be removed for simplicity.
 
-- 🔄 **Split Visual Section into Two Equal Parts**  
+- **Split Visual Section into Two Equal Parts**  
   - **Left:** Display the Heatmap  
   - **Right:** Display Graph/Chart  
   This layout improves visual clarity and content distribution.
 
-- 🧭 **Centralize Page Layout**  
+- **Centralize Page Layout**  
   Ensure the entire page content is centered to enhance visual balance and user focus.
 
-- 🎨 **Unify Color Scheme**  
+- **Unify Color Scheme**  
   Use a simplified, consistent theme across all graphs and charts for a more professional look.
 
-## 📚 Action Items – Anson
+## Anson
 
-- 📖 **Study Backend Scraping Process**  
+- **Study Backend Scraping Process**  
   Anson should understand how the backend scraping works and what data it retrieves.
 
-- 🧪 **Study the Pipelines**  
+- **Study the Pipelines**  
   Gain a clear understanding of backend data pipelines and flow.
 
-- ⚙️ **Fix Admin "Start Scraping" Button**  
+- **Fix Admin "Start Scraping" Button**  
   Ensure the "Start Scraping" button on the Admin page triggers the backend scraping functionality correctly when clicked.
 
 
