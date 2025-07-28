@@ -15,5 +15,6 @@
 <summary>Week 2 David Meeting Date:</summary>
 
 - Week 2 notes here
-
+# David meeting notes
+- Ahmad: 
 </details>
