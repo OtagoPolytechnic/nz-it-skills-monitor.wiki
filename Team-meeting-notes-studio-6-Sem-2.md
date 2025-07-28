@@ -16,9 +16,9 @@
 
 # David Meeting Notes
 
-**Attendees:** Ahmad
+- Ahmad
 
-## Action Items / Feedback from Ahmad
+- Action Items / Feedback from David
 
 - Remove the standalone heatmap toggle button.
 - Split the first visual section into two equal parts:
