@@ -12,9 +12,20 @@
 </details>
 
 <details>
-<summary>Week 2 Meeting Date:28/07/2025</summary>
+<summary>Week 2 Meeting Date: 28/07/2025</summary>
 
-- Week 2 notes here
-# David meeting notes
-- Ahmad: 
+# David Meeting Notes
+
+**Attendees:** Ahmad
+
+## Action Items / Feedback from Ahmad
+
+- Remove the standalone heatmap toggle button.
+- Split the first visual section into two equal parts:
+  - Left: Heatmap  
+  - Right: Graph/chart
+- Centralize the page layout for improved visual balance.
+- Simplify the color scheme and apply a consistent theme across all graphs.
+
 </details>
+
