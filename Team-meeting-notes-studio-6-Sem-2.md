@@ -34,24 +34,15 @@
 
 ---
 
-## 📚 Action Item – Anson
+## Anson
 
-- 📖 **Study Backend Scraping Process**  
+- **Study Backend Scraping Process**  
   Anson should understand how the backend scraping works and what data it retrieves.
 
-- ⚙️ **Fix Admin "Start Scraping" Button**  
+- **Fix Admin "Start Scraping" Button**  
   Ensure the "Start Scraping" button on the Admin page triggers the backend scraping functionality correctly when clicked.
 
 ---
-
-## 📌 Next Steps
-
-- [ ] Refactor layout according to David's feedback  
-- [ ] Remove unnecessary toggle UI components  
-- [ ] Update theme and colors across all charts  
-- [ ] Verify Admin button triggers backend  
-- [ ] Anson to document understanding of the scraping process
-
 
 </details>
 
