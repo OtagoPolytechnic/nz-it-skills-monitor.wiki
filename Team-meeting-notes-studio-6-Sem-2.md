@@ -52,6 +52,42 @@
 - [ ] Review progress during next team meeting 
 
 </details>
+<details>
+<summary>Week 3 Meeting Date: 04/08/2025</summary>
+
+# 📝 David Meeting Notes
+
+## Tasks & Feedback
+
+- **Implement Stop Button for Scraping**  
+  A "Stop" button should be added to halt scraping.  
+  Only data from **successfully completed scrapes** should be submitted to the database.
+
+- **Display Last Scraping Timestamp**  
+  The **Admin Page** should display the **date and time** of the last completed scraping session.
+
+- **Frontend Template Integration**  
+  Consider using a **template** to give the frontend a more **polished and professional appearance**.
+
+- **Fix Salary Display**  
+  Ensure **salary values** are extracted and rendered accurately.
+
+- **Simplify Admin Password**  
+  Update the admin panel password to a **simpler, more memorable version** (for testing/demo purposes).
+
+- **Frontend UI Enhancement**  
+  Focus on **refining visual design**, ensuring a **professional look and feel**, consistent with modern UI/UX standards.
+
+## 📌 Next Steps
+
+- [ ] Add stop functionality and restrict database entries to completed scrapes  
+- [ ] Show last scrape timestamp on Admin page  
+- [ ] Apply frontend UI improvements using a template  
+- [ ] Fix salary rendering  
+- [ ] Update admin password  
+- [ ] Finalize layout and styling polish  
+
+</details>
 
 
 
