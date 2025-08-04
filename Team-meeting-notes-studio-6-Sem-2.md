@@ -52,3 +52,11 @@
 - [ ] Review progress during next team meeting 
 
 </details>
+
+
+* stop button after starting scraping ( only submit the ones that been completed after scraping to the database )
+* scraping should show when was the last scraping done ( in admin page ), 
+* template for the frontend
+* fix the salary
+* change the password to something easier
+* focus more on the frontend to make it look professional
