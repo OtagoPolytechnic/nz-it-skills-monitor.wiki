@@ -77,6 +77,11 @@
 
 - **Frontend UI Enhancement**  
   Focus on **refining visual design**, ensuring a **professional look and feel**, consistent with modern UI/UX standards.
+- **Mobile-Friendly Navbar (Burger Menu)**  
+  Add a **hamburger-style menu** to the navigation bar for mobile view to improve accessibility.
+
+- **Responsive Charts and Layout**  
+  Make sure that **charts, graphs, and visual elements** adjust correctly when the page is resized or viewed on different devices.
 
 ## 📌 Next Steps
 
@@ -86,6 +91,8 @@
 - [ ] Fix salary rendering  
 - [ ] Update admin password  
 - [ ] Finalize layout and styling polish  
+- [ ] Implement responsive navbar (burger menu)  
+- [ ] Make charts and layout fully responsive for different screen sizes
 
 </details>
 
