@@ -34,7 +34,7 @@ SECRET_KEY='NZITSkillsMonitorApplication'
 export GUNICORN_CMD_ARGS="--timeout 600"
 
 ADMIN_USERNAME="admin"
-ADMIN_PASSWORD="verylongadminpassword"
+ADMIN_PASSWORD="password"
 ```
 
 ## 2. Import the Database
