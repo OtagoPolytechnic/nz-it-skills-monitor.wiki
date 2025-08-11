@@ -96,5 +96,41 @@
 
 </details>
 
+<details>
+<summary>Week 4 Meeting Date: 11/08/2025</summary>
 
+# 📝 David Meeting Notes
+
+## Ahmad
+
+- **Add Key Metrics at Top of Page**  
+  Display important summary details (e.g., **Total Jobs**, **Average Salary**, and other key statistics) at the top of the homepage for quick insights.
+
+- **Optimize Graph Layout**  
+  - Replace the single large chart format with **2–3 columns of smaller graphs/bars** to use space more effectively.
+  - This will allow multiple datasets to be visible at once without excessive scrolling.
+
+- **Show Data Over Time on Home Page** *(Important)*  
+  Include a graph or chart showing trends (e.g., job counts or salaries over time) directly on the home page.
+
+- **Enhance Visual Aesthetics**  
+  Improve the graphs section and overall color scheme for a cleaner, more modern, and professional appearance.
+
+## Anson
+
+- **Backend: Fix Salary Data**  
+  Correct salary extraction and ensure accurate values are stored and displayed.
+
+- **Store Scrape Date**  
+  Save the date of each scraping session in the database so it can be used for overtime trend graphs or tables.
+
+## 📌 Next Steps
+
+- [ ] Ahmad to add summary metrics and improve graph layout/design  
+- [ ] Ahmad to implement data-over-time visualization on the home page  
+- [ ] Anson to fix salary extraction logic  
+- [ ] Anson to ensure each scrape date is saved in the database  
+- [ ] Final review of UI and backend updates before the next meeting  
+
+</details>
 
