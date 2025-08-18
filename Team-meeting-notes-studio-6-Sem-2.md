@@ -134,3 +134,33 @@
 
 </details>
 
+<details>
+<summary>Week 5 Meeting Date: 18/08/2025</summary>
+
+# 📝 David Meeting Notes
+
+## Ahmad
+
+- **Overtime Chart Layout**  
+  Adjust the **overtime chart** to take up half the page width.  
+  Make it **switchable** between **location view** and **heatmap view** for better flexibility.
+
+- **Horizontal Bar Graphs**  
+  Update the current bar graph design so that bars are **horizontal** instead of vertical for improved readability.
+
+- **Navbar Improvements**  
+  - Significantly refine the navbar styling and responsiveness.  
+  - Ensure a cleaner, more modern look.  
+  - Improve the dropdown menu functionality and appearance.
+
+- **Rename Dashboard Metric**  
+  Change the label **"IT Monitor"** to **"IT Skills Monitor"** for clarity and consistency.
+
+## 📌 Next Steps
+
+- [ ] Implement half-width overtime chart with toggle between location and heatmap views  
+- [ ] Convert vertical bar graph to horizontal format  
+- [ ] Improve navbar design and dropdown usability  
+- [ ] Rename “IT Monitor” to “IT Skills Monitor” across the UI  
+
+</details>
