@@ -173,3 +173,44 @@
 
 </details>
 
+<details>
+<summary>Week 6 Meeting Date: 25/08/2025</summary>
+
+# 📝 David Meeting Notes
+
+## Ahmad
+
+- **Website Optimization (High Priority)**  
+  The website is still taking too long to load. Improving performance and reducing load time should be treated as a top priority task.
+
+- **Visualization Timeline**  
+  No urgency for new visualizations — optimization takes precedence. Visual features can be rolled out later.
+
+- **Job Over Time Chart**  
+  Modify the job-over-time chart to occupy **half the page width**.  
+  Add a new feature showing **jobs per scrape as bar charts** for clearer historical comparisons.
+
+- **Summary Cards vs. Overall Database Trends**  
+  Current discrepancy:  
+  - **Summary Card** shows *Communication Skills* as most in demand.  
+  - **Bar Chart** shows *Problem Solving* as the top skill.  
+  This needs to be **discussed with David** since the difference arises because summary cards reflect **only the last scrape**, while bar charts reflect the **entire database**.
+
+- **Word Cloud Enhancement**  
+  Provide an option with a **better color scheme** for the word cloud to improve readability and aesthetics.
+
+- **Heatmap Adjustment**  
+  Resize the heatmap to be **smaller and more focused on New Zealand**.  
+  Currently, there is too much wasted space on the left and right sides of the map.
+
+## 📌 Next Steps
+
+- [ ] Optimize page load performance (highest priority)  
+- [ ] Adjust job-over-time chart and add jobs-per-scrape bars  
+- [ ] Discuss summary card vs. overall trends discrepancy with David  
+- [ ] Improve word cloud color scheme option  
+- [ ] Resize heatmap to focus more tightly on NZ  
+
+</details>
+
+
