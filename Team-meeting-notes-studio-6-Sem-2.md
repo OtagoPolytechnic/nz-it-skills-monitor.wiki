@@ -176,7 +176,7 @@
 <details>
 <summary>Week 6 Meeting Date: 25/08/2025</summary>
 
-# 📝 David Meeting Notes
+# David Meeting Notes
 
 ## Ahmad
 
@@ -203,7 +203,7 @@
   Resize the heatmap to be **smaller and more focused on New Zealand**.  
   Currently, there is too much wasted space on the left and right sides of the map.
 
-## 📌 Next Steps
+## Next Steps
 
 - [ ] Optimize page load performance (highest priority)  
 - [ ] Adjust job-over-time chart and add jobs-per-scrape bars  
