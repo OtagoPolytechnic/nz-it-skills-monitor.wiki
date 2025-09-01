@@ -213,4 +213,33 @@
 
 </details>
 
+<details>
+<summary>Week 7 Meeting Date: 01/09/2025</summary>
+
+# 📝 David Meeting Notes
+
+## Ahamd is missing
+
+- **Job Over Time Layout Fix**  
+  Adjust the **Job Over Time** chart so it only takes up **half the page width**.  
+  Place the **Locations chart** directly next to it for better use of space and easier comparison.
+
+- **Word Cloud Improvements**  
+  Update the **Word Cloud color scheme** to better match the overall project design.  
+  Reduce the **large gaps between words** to create a denser, more balanced layout.
+
+- **Programming Language Filtering**  
+  Refine the programming language data so that **SQL, HTML, and CSS** are filtered out.  
+  These should not appear under **Programming Languages**, as they are not actual languages in this context.
+
+## 📌 Next Steps
+
+- [ ] Fix Job Over Time chart width and place Locations chart beside it  
+- [ ] Improve Word Cloud color scheme and spacing  
+- [ ] Filter out non-programming languages (SQL, HTML, CSS) from programming language data  
+
+</details>
+
+
+
 
