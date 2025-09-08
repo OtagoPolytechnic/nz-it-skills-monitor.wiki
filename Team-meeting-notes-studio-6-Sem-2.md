@@ -240,6 +240,44 @@
 
 </details>
 
+<details>
+<summary>Week 8 — 08/09/2025</summary>
+
+# 📝 David Meeting Notes
+
+## Tasks
+
+- **Super Table for Averages**  
+  Create a table that precomputes averages and other calculations so the website does not need to scan the full database on each refresh.  
+
+- **Job Title & Company Placement**  
+  Move the **Job Title** and **Company** charts higher on the page.  
+
+- **Standardize Bar Chart Colors**  
+  Ensure all bar charts use the same color scheme.  
+
+- **Pie Chart Limit**  
+  Cap the number of slices in pie charts and experiment with values to find what looks best.  
+
+- **Word Cloud Expansion**  
+  Increase the default word count limit in the word cloud to **20–30 words**.  
+
+- **Job Title Chart Labels**  
+  Add padding so long job names are not cut off.  
+
+- **Recent Month Indicator**  
+  Make it clear that Job Title and Company charts display **recent month data** only, not overall.  
+
+## 📌 Next Steps
+- [ ] Build and connect super table for averages  
+- [ ] Reorder layout: bring Job Title and Company up  
+- [ ] Apply consistent bar chart colors  
+- [ ] Cap pie slices and test limits  
+- [ ] Increase word cloud to 20–30 words  
+- [ ] Add padding for Job Title labels  
+- [ ] Show “Recent Month” note on Job Title & Company charts  
+
+</details>
 
 
 
