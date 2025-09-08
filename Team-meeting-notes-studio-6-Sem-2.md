@@ -241,7 +241,7 @@
 </details>
 
 <details>
-<summary>Week 8 — 08/09/2025</summary>
+<summary>Week 8 meeting date — 08/09/2025</summary>
 
 # 📝 David Meeting Notes
 
