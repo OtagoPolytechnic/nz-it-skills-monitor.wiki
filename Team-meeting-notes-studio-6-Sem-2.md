@@ -241,7 +241,7 @@
 </details>
 
 <details>
-<summary>Week 8 meeting date — 08/09/2025</summary>
+<summary>Week 8 meeting date:08/09/2025</summary>
 
 # 📝 David Meeting Notes
 
@@ -279,5 +279,47 @@
 
 </details>
 
+<details>
+<summary>Week 9 Meeting Date: 15/09/2025</summary>
 
+# David Meeting Notes
 
+## Tasks
+
+- **Entry-Level Job Chart**  
+  Add a new chart specifically for entry-level job postings.
+
+- **Fix Text Cut-Off**  
+  Ensure text is not cut off in the **Top Job Title** and **Top Hiring Companies** charts.
+
+- **Remove Duplicates in Charts**  
+  Normalize data to merge duplicates (e.g., “pyhton” and “Python” should be counted as one).
+
+- **Filter Out Irrelevant Items**  
+  - Remove **CSS** and **HTML** from programming languages.  
+  - Remove **Agile** from frameworks.  
+
+- **Data Relevance Per Chart**  
+  Ensure each chart only pulls data relevant to its category.
+
+- **Optimize OpenAI Prompts**  
+  Improve prompt efficiency in `seekscraper/utils/openai_requests.py` to lower API costs.
+
+- **Deployment**  
+  Use **Replit on GitHub** for deployment.
+
+- **README Improvements**  
+  Significantly expand and clarify the project README to make it easier for future students to understand.
+
+## Next Steps
+
+- [ ] Create and integrate Entry-Level Job chart  
+- [ ] Fix label cut-off issues in Job Title and Company charts  
+- [ ] Implement duplicate merging for chart data  
+- [ ] Exclude CSS, HTML, and Agile from charts where irrelevant  
+- [ ] Refactor chart queries to only use category-specific data  
+- [ ] Refine OpenAI prompts for cost efficiency  
+- [ ] Deploy project using Replit on GitHub  
+- [ ] Rewrite and expand README for clarity and future use  
+
+</details>
