@@ -27,7 +27,7 @@ npm run dev
 copy paste this into the env:
 
 ```
-DATABASE_URL=postgresql://database_owner:pYQiHTSRl52P@ep-steep-haze-a780lokd-pooler.ap-southeast-2.aws.neon.tech/database?sslmode=require
+DATABASE_URL=postgresql://database_owner:pYQiHTSRl52P@ep-empty-haze-a7tyhgqr-pooler.ap-southeast-2.aws.neon.tech/database?sslmode=require
 FLASK_APP=index.py
 PIPENV_VERBOSITY=-1
 SECRET_KEY='NZITSkillsMonitorApplication'
