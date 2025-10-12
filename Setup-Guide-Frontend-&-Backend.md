@@ -37,9 +37,7 @@ ADMIN_USERNAME="admin"
 ADMIN_PASSWORD="Password"
 ```
 
-## 2. Import the Database
-
-## 3. Set Up Python Virtual Environment
+## 2. Set Up Python Virtual Environment
 
 Step 1: Navigate to the `backend` directory
 Step 2: Create a virtual environment (if it doesn't exist)
@@ -62,7 +60,7 @@ Step 6: Run the development server
 ```
 python index.py
 ```
-## 4. Apply Database Migrations (open `another terminal`)
+## 3. Apply Database Migrations (open `another terminal`)
 Step 1: Navigate to the backend directory again
 Step 2: Activate the virtual environment
 ```
