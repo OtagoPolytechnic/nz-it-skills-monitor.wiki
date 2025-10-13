@@ -325,3 +325,6 @@
 </details>
 
 week 11 just work on what we left on week 9
+
+week 12 
+important fix is the loading time, make a super table that has data just like top hiring company or and just has 2 field like name and number of job, so that server doesnt need to go through the whole database and count each of them each time we load website
