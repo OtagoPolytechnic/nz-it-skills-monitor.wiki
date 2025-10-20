@@ -324,7 +324,91 @@
 
 </details>
 
-week 11 just work on what we left on week 9
+<details>
+<summary>Week 11 Meeting Date: 22/09/2025</summary>
 
-week 12 
-important fix is the loading time, make a super table that has data just like top hiring company or and just has 2 field like name and number of job, so that server doesnt need to go through the whole database and count each of them each time we load website
+# 📝 David Meeting Notes  
+
+## Tasks & Focus  
+
+- **Continue Outstanding Week 9 Tasks**  
+  All incomplete tasks from **Week 9** must be finalized before moving forward.  
+  Prioritize functional fixes and data accuracy over new features.  
+
+- **Entry-Level Jobs Chart**  
+  Ensure the **Entry-Level Roles Chart** displays clean, readable labels without truncation.  
+  Verify the data source correctly categorizes job titles as “entry level.”  
+
+- **Duplicate and Relevance Fixes**  
+  Confirm that **duplicate merging** and **irrelevant-term filtering** (CSS, HTML, Agile) are fully implemented across all charts.  
+
+- **Chart Consistency Check**  
+  Each chart must pull **only relevant category-specific data** to maintain accuracy and load efficiency.  
+
+## 📌 Next Steps  
+
+- [ ] Complete remaining Week 9 tasks (clean-up and data fixes)  
+- [ ] Finalize Entry-Level Roles Chart labels and data source  
+- [ ] Validate duplicate and irrelevant-term filter logic  
+- [ ] Verify chart data integrity and relevance  
+
+</details>
+
+<details>
+<summary>Week 12 Meeting Date: 29/09/2025</summary>
+
+# 📝 David Meeting Notes  
+
+## High Priority Fix  
+
+- **⚡ Loading Time Optimization (Major Issue)**  
+  The website still loads too slowly.  
+  Implement a **“Super Table” approach** that pre-computes and stores summary data to eliminate heavy on-the-fly database queries.  
+
+- **Super Table Design Requirement**  
+  - Must mimic the structure of existing summary tables (e.g., Top Hiring Companies).  
+  - Should contain only two fields: `name` and `number_of_jobs`.  
+  - This will drastically reduce load times and improve server response efficiency.  
+
+- **Performance Testing**  
+  After implementing the Super Table, benchmark load times before and after optimization to verify improvement.  
+
+## 📌 Next Steps  
+
+- [ ] Build and connect Super Table with fields `name` and `number_of_jobs`  
+- [ ] Integrate Super Table queries into dashboard metrics  
+- [ ] Measure and document page load improvements  
+- [ ] Ensure charts and summary cards load data from Super Table  
+
+</details>
+
+<details>
+<summary>Week 13 Meeting Date: 06/10/2025</summary>
+
+# 📝 David Meeting Notes  
+
+## Tasks & Bug Fixes  
+
+- **Chart Error Fixes**  
+  Investigate and resolve any remaining chart errors. Focus on the **Average Salary per Scrape** graph that is currently throwing errors.  
+
+- **Ongoing Load Time Issues**  
+  Even after implementing Super Tables, the website is still slow. Profile the frontend and backend to identify remaining bottlenecks.  
+  Consider caching mechanisms or additional data simplification if necessary.  
+
+- **Chart Rendering and Display Fixes**  
+  - **Salary Distribution Chart:** Ensure the date labels at the bottom are fully visible and not cut off.  
+  - **Jobs Posted Over Time:** Fix date cut-off at bottom of chart.  
+  - **Entry-Level Roles Chart:** Prevent chart labels from being truncated.  
+
+- **UI Consistency**  
+  Verify color scheme and font sizes across all charts for a uniform visual experience.  
+
+## 📌 Next Steps  
+
+- [ ] Debug and fix Average Salary per Scrape error  
+- [ ] Recheck loading time improvements post-optimization  
+- [ ] Fix label cut-off issues in all affected charts  
+- [ ] Ensure consistent chart styling and readability  
+
+</details>
